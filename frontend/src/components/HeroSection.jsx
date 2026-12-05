@@ -15,7 +15,7 @@ export default function HeroSection() {
       {/* Portrait: first on mobile, right column on desktop */}
       <div className="order-first lg:order-last rounded-xl overflow-hidden bg-light-surface-container-low">
         <img
-          src="/public/melike_portrait.jpg"
+          src="/melike_portrait.jpg"
           alt="Psk. Melike Çiftçi, Erzurum terapi ofisinde"
           className="w-full h-64 lg:h-80 object-cover object-top"
         />
