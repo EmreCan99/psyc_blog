@@ -1,0 +1,137 @@
+/* -------------------------------------------------------------------------- */
+/* Google Fonts Import                                                        */
+/* Fraunces (editorial display/headings) & Plus Jakarta Sans (body/labels)    */
+/* -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* -------------------------------------------------------------------------- */
+/* Design System Tokens                                                       */
+/* Mapped directly to the Tailwind utility classes used in App.jsx            */
+/* -------------------------------------------------------------------------- */
+@theme {
+  /* --- Surface Colors (Flat Tonal Layers, Zero Drop Shadows) --- */
+  --color-light-surface: #FEF8F3;                   /* Main warm-linen page background & mobile sticky header */
+  --color-light-surface-container-low: #F8F3EE;     /* Bio section, blog rows, portrait container, mobile menu */
+  --color-light-surface-container: #F2EDE8;         /* Hover background for blog rows & mobile menu button */
+  --color-light-surface-container-lowest: #FFFFFF;  /* Input field background inside the booking form */
+  --color-light-surface-variant: #ECDEF3;           /* Contact & Booking block and secondary WhatsApp button */
+
+  /* --- Primary Brand Colors (Vivid Plum) --- */
+  --color-light-primary: #6200A9;                   /* Primary CTA buttons, active nav links, icons, focus rings */
+  --color-light-on-primary: #FFFFFF;                /* Text and icons placed on primary buttons */
+  --color-light-primary-container: #7E22CE;         /* Hover fill for primary and secondary pill buttons */
+  --color-light-on-primary-container: #E4C5FF;      /* Light accent text on primary-container surfaces */
+
+  /* --- Secondary Accent Colors (Warm Amber) --- */
+  --color-light-secondary: #9B4500;                 /* Eyebrow labels, blog dates, reading times, location subtitle */
+  --color-light-on-secondary: #FFFFFF;              /* Text placed on secondary backgrounds */
+
+  /* --- Text & Hairline Dividers --- */
+  --color-light-on-surface: #1D1B19;                /* Main headings, brand title, form labels, contact text */
+  --color-light-on-surface-variant: #4C4354;        /* Body copy, blog summaries, inactive nav links */
+  --color-light-outline: #7E7385;                   /* High-contrast UI boundaries */
+  --color-light-outline-variant: #CFC2D6;           /* Section dividers, header/footer rules, input borders */
+
+  /* --- Feedback Colors --- */
+  --color-light-error: #BA1A1A;                     /* Form validation errors */
+  --color-light-on-error: #FFFFFF;                  /* Text on error surfaces */
+
+  /* --- Font Families --- */
+  --font-display: "Fraunces", serif;                /* Hero display title */
+  --font-headline: "Fraunces", serif;               /* Section & brand headings */
+  --font-title: "Plus Jakarta Sans", sans-serif;    /* Blog titles & card headings */
+  --font-body: "Plus Jakarta Sans", sans-serif;     /* Paragraphs & form inputs */
+  --font-label: "Plus Jakarta Sans", sans-serif;    /* Buttons, nav links, eyebrows, metadata */
+
+  /* --- Typography Scale (Desktop + Mobile Counterparts) --- */
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg--letter-spacing: -0.75px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 27px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 23px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  /* --- Spacing Scale (8px Base Rhythm) --- */
+  --spacing-gutter-xs: 4px;                         /* Micro gaps (label-to-input, icon spacing) */
+  --spacing-gutter-sm: 8px;                         /* Small inline gaps (buttons, nav items) */
+  --spacing-gutter-md: 16px;                        /* Standard element spacing */
+  --spacing-gutter-lg: 24px;                        /* Card/block padding & medium gaps */
+  --spacing-gutter-xl: 32px;                        /* Large section internal padding */
+  --spacing-section-mobile: 48px;                   /* Vertical gap between sections on mobile */
+  --spacing-section: 80px;                          /* Vertical gap between sections on desktop */
+  --spacing-page-margin: 24px;                      /* Horizontal outer page padding on mobile */
+
+  /* --- Border Radius (Soft Editorial Corners & Pill Buttons) --- */
+  --radius-sm: 8px;                                 /* Form input fields */
+  --radius-md: 16px;                                /* Default medium containers */
+  --radius-lg: 20px;                                /* Interactive blog rows */
+  --radius-xl: 24px;                                /* Bio, Contact, and Portrait tonal blocks */
+  --radius-full: 9999px;                            /* Pill CTA buttons and circular icon buttons */
+
+  /* --- Motion & Transitions --- */
+  --transition-duration-state-change: 150ms;        /* Button and link hover transitions */
+  --transition-duration-surface-enter: 250ms;       /* Drawer or panel reveal duration */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Base Document Defaults                                                     */
+/* -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;                        /* Smooth anchor scrolling for sidebar & header links */
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+}
