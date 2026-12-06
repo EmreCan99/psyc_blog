@@ -7,9 +7,14 @@ import {Calendar, MessageCircle} from "lucide-react"
 /* Asymmetric split on desktop (text left, portrait right); stacked on mobile */
 /* -------------------------------------------------------------------------- */
 export default function HeroSection() {
+
+const message = encodeURIComponent("Merhaba, randevu hakkında bilgi almak istiyorum.");
+const waHref = `https://wa.me/393453528962?text=${message}`;
+
+
   return (
     <section
-      id="giris"
+      id="hero"
       className="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-gutter-lg lg:gap-gutter-xl items-center"
     >
       {/* Portrait: first on mobile, right column on desktop */}
@@ -39,7 +44,7 @@ export default function HeroSection() {
         {/* Action buttons: stacked full-width on mobile, inline pills on desktop */}
         <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm lg:gap-gutter-md pt-gutter-xs">
           <a
-            href="#iletisim"
+            href="#contact"
             className="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 lg:py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
             <Calendar className="w-4 h-4 lg:hidden" aria-hidden="true" />
@@ -47,7 +52,7 @@ export default function HeroSection() {
           </a>
 
           <a
-            href="https://wa.me/905320000000"
+            href={waHref}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-variant text-light-on-surface-variant px-6 py-3.5 lg:py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"

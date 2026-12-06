@@ -8,7 +8,7 @@ import { MapPin, Phone, Mail } from "lucide-react"
 export default function ContactSection() {
   return (
     <section
-      id="iletisim"
+      id="contact"
       className="rounded-xl bg-light-surface-variant p-gutter-lg lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg lg:gap-gutter-xl items-start"
     >
       {/* Left column: intro & contact list */}

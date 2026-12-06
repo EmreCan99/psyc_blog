@@ -8,7 +8,7 @@ import { MapPin, Video } from "lucide-react";
 export default function BioSection() {
   return (
     <section
-      id="hakkinda"
+      id="about"
       className="rounded-xl bg-light-surface-container-low p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-lg"
     >
       <div className="flex flex-col gap-gutter-xs lg:gap-gutter-sm">

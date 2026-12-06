@@ -4,51 +4,63 @@ import { Calendar } from 'lucide-react';
 
 /* -------------------------------------------------------------------------- */
 /* Desktop Sticky Left-Rail Navigation                                        */
-/* Shown on desktop (>= lg). Holds brand title, anchor links, and primary CTA */
+/* Shown on desktop (>= lg). Holds brand title, anchor links, and primary CTA (call to action) */
 /* -------------------------------------------------------------------------- */
 
 export default function SidebarNav() {
   return (
     <aside className="hidden lg:flex sticky top-12 flex-col gap-gutter-xl">
+
       {/* Brand header */}
       <div className="flex flex-col gap-gutter-xs">
+
         <a
-          href="#giris"
-          className="font-headline text-headline-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change"
+          href="#top"
+          className="font-headline text-headline-md text-light-on-surface hover:text-light-primary 
+            transition-colors duration-state-change"
         >
           Psk. Melike Çiftçi
         </a>
         <span className="font-label text-label-sm text-light-secondary">
-           Erzurum · Online
+          Erzurum · Online
         </span>
       </div>
 
       {/* In-page anchor links */}
       <nav aria-label="Sayfa içi menü" className="flex flex-col gap-gutter-sm">
         <a
-          href="#giris"
-          className="inline-flex items-center gap-gutter-sm py-1.5 font-label text-label-lg text-light-primary"
+          href="#top"
+          className="inline-flex items-center gap-gutter-sm py-1.5 
+            font-label text-label-lg text-light-on-surface-variant hover:text-light-primary 
+            transition-colors duration-state-change"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-light-primary" aria-hidden="true" />
+          {/* indicator pill --- for later */}
+          <span className="w-1.5 h-1.5 rounded-full bg-transparent" aria-hidden="true" />
           <span>Başlangıç</span>
         </a>
         <a
-          href="#hakkinda"
-          className="inline-flex items-center gap-gutter-sm py-1.5 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+          href="#about"
+          className="inline-flex items-center gap-gutter-sm py-1.5 
+            font-label text-label-lg text-light-on-surface-variant hover:text-light-primary 
+            transition-colors duration-state-change"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-transparent" aria-hidden="true" />
           <span>Hakkımda</span>
         </a>
         <a
-          href="#yazilar"
-          className="inline-flex items-center gap-gutter-sm py-1.5 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+          href="#blog"
+          className="inline-flex items-center gap-gutter-sm py-1.5 
+            font-label text-label-lg text-light-on-surface-variant hover:text-light-primary 
+            transition-colors duration-state-change"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-transparent" aria-hidden="true" />
           <span>Yazılar</span>
         </a>
         <a
-          href="#iletisim"
-          className="inline-flex items-center gap-gutter-sm py-1.5 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+          href="#contact"
+          className="inline-flex items-center gap-gutter-sm py-1.5 
+            font-label text-label-lg text-light-on-surface-variant hover:text-light-primary 
+            transition-colors duration-state-change"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-transparent" aria-hidden="true" />
           <span>İletişim</span>
@@ -58,8 +70,11 @@ export default function SidebarNav() {
       {/* Primary sidebar CTA */}
       <div className="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
         <a
-          href="#iletisim"
-          className="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+          href="#contact"
+          className="inline-flex items-center justify-center gap-gutter-sm rounded-full 
+            bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg 
+            transition-colors duration-state-change ease-state-change 
+            hover:bg-light-primary-container"
         >
           <Calendar className="w-4 h-4" aria-hidden="true" />
           <span>Randevu Al</span>

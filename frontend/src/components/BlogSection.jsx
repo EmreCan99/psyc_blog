@@ -1,29 +1,34 @@
-import {ArrowRight, ArrowUpRight} from "lucide-react"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
 
 /* -------------------------------------------------------------------------- */
 /* Blog Section                                                               */
 /* Two featured essays in flat tonal rows with subtle hover background shift  */
 /* -------------------------------------------------------------------------- */
-const BLOG_POSTS = [
-  {
-    id: 'yazi-sinirlar',
-    meta: '14 Ekim 2026 · 4 dk okuma',
-    title: 'Sınır Koymak Neden Suçluluk Hissettirir?',
-    excerpt:
-      'Hayır diyebilmenin ilişkileri zedelemek yerine nasıl daha dürüst ve sağlıklı bağlar kurduğuna dair kısa bir bakış.',
-  },
-  {
-    id: 'yazi-belirsizlik',
-    meta: '28 Eylül 2026 · 5 dk okuma',
-    title: 'Belirsizlikle Başa Çıkmak ve Kontrol İhtiyacı',
-    excerpt:
-      'Her şeyi öngörmeye çalışmak zihni nasıl yorar ve belirsizliğe dayanıklılık günlük yaşamda nasıl gelişir?',
-  },
-];
 
-export default function BlogSection() {
+
+export default function BlogSection(props) {
+
+  const BLOG_POSTS = [
+    {
+      id: 'yazi-sinirlar',
+      meta: '14 Ekim 2026 · 4 dk okuma',
+      title: 'Sınır Koymak Neden Suçluluk Hissettirir?',
+      excerpt:
+        'Hayır diyebilmenin ilişkileri zedelemek yerine nasıl daha dürüst ve sağlıklı bağlar kurduğuna dair kısa bir bakış.',
+    },
+    {
+      id: 'yazi-belirsizlik',
+      meta: '28 Eylül 2026 · 5 dk okuma',
+      title: 'Belirsizlikle Başa Çıkmak ve Kontrol İhtiyacı',
+      excerpt:
+        'Her şeyi öngörmeye çalışmak zihni nasıl yorar ve belirsizliğe dayanıklılık günlük yaşamda nasıl gelişir?',
+    },
+  ];
+
+
+
   return (
-    <section id="yazilar" className="flex flex-col gap-gutter-md lg:gap-gutter-lg">
+    <section id="blog" className="flex flex-col gap-gutter-md lg:gap-gutter-lg">
       {/* Section header */}
       <div className="flex items-center justify-between gap-gutter-md">
         <div className="flex flex-col gap-gutter-xs">
@@ -33,13 +38,13 @@ export default function BlogSection() {
           </h2>
         </div>
 
-        <a
-          href="#yazilar"
+        <button
+          onClick={() => props.setWhichPage("blogPage")}
           className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline"
         >
           <span>Tüm yazılar</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
-        </a>
+        </button>
       </div>
 
       {/* Article rows */}
