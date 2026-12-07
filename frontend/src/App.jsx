@@ -42,7 +42,7 @@ export default function App() {
         window.location.pathname + window.location.search
       );
     }
-  }, [whichPage]);
+  }, [whichPage, isAdminPageOpen]);
 
   // scroll to the top on every page render 
   useEffect(() => {

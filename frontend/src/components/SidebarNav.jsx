@@ -15,7 +15,7 @@ export default function SidebarNav() {
       <div className="flex flex-col gap-gutter-xs">
 
         <a
-          href="#top"
+          href="https://melikeciftci.com"
           className="font-headline text-headline-md text-light-on-surface hover:text-light-primary 
             transition-colors duration-state-change"
         >

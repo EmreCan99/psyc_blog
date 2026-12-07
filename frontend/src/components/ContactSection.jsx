@@ -99,7 +99,7 @@ export default function ContactSection() {
               className="text-light-primary focus:ring-light-primary"
             />
             <span className="font-body text-body-md text-light-on-surface">
-              Yüz yüze ( Erzurum)
+              Yüz yüze
             </span>
           </label>
           <label className="inline-flex items-center gap-gutter-xs cursor-pointer">

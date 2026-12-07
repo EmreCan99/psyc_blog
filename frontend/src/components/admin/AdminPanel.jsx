@@ -142,7 +142,7 @@ export default function AdminPanel({ onLogout, onViewSite }) {
                 <div className="flex flex-col gap-gutter-xl">
                     <div className="flex items-center justify-between">
                         <div className="flex flex-col">
-                            <span className="font-headline text-title-lg text-light-on-surface">Psk. Elif Yılmaz</span>
+                            <span className="font-headline text-title-lg text-light-on-surface">Psk. Melike Çiftçi</span>
                             <span className="font-label text-label-sm text-light-secondary">Yönetici Paneli</span>
                         </div>
                         <button
