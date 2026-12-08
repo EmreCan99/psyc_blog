@@ -30,7 +30,7 @@ export default function BioSection() {
           <MapPin className="w-5 h-5 text-light-primary shrink-0 mt-0.5" aria-hidden="true" />
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-title text-title-lg text-light-on-surface">
-              Yüz Yüze ·  Erzurum
+              Yüz Yüze
             </span>
             <span className="font-body text-body-md text-light-on-surface-variant">
               Cadde üzerinde sessiz, ulaşımı kolay ofis.

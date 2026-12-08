@@ -18,9 +18,9 @@ import {
 
 /* Hardcoded sample data for UI preview */
 const PATIENT_REQUESTS = [
-    { name: 'Zeynep Demir', phone: '0532 418 22 10', type: 'Yüz yüze (Kadıköy)', date: '06 Ara 2026', status: 'Yeni' },
+    { name: 'Zeynep Demir', phone: '0532 418 22 10', type: 'Yüz yüze', date: '06 Ara 2026', status: 'Yeni' },
     { name: 'Mert Kaya', phone: '0541 902 14 77', type: 'Online', date: '05 Ara 2026', status: 'Yeni' },
-    { name: 'Ayşe Çelik', phone: '0505 711 38 92', type: 'Yüz yüze (Kadıköy)', date: '04 Ara 2026', status: 'Arandı' },
+    { name: 'Ayşe Çelik', phone: '0505 711 38 92', type: 'Yüz yüze', date: '04 Ara 2026', status: 'Arandı' },
     { name: 'Caner Aydın', phone: '0533 640 55 01', type: 'Online', date: '02 Ara 2026', status: 'Arandı' },
 ];
 
